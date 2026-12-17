@@ -165,14 +165,12 @@
 
     header img.profile {
       border-radius: 50%;
-      width: 154px;
-      height: 154px;
+      width: 160px;
+      height: 160px;
       object-fit: cover;
       border: 2px solid rgba(255, 255, 255, 0.45);
-      padding: 4px;
-      background: rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(12px);
-      box-shadow: 0 14px 32px rgba(24, 30, 42, 0.25);
+      padding: 0;
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.18), 0 14px 32px rgba(24, 30, 42, 0.25);
     }
 
     header h1 {
@@ -360,8 +358,12 @@
       border-radius: 15px; /* iOS App Icon Squircle */
       object-fit: cover;
       flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      box-shadow: 0 6px 14px rgba(22, 28, 40, 0.2);
+      border: 1px solid rgba(15, 23, 42, 0.38);
+      box-shadow: 0 6px 14px rgba(22, 28, 40, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    #tools .card-header img {
+      border-radius: 50%;
     }
 
     .card-header h3 {
@@ -381,16 +383,14 @@
       font-size: 0.9rem;
     }
 
+    /* PLATFORMS */
     .platforms {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.92rem;
+      gap: 10px;
+      font-size: 1.2rem;
+      line-height: 1;
       color: #eef2fa;
-      background: rgba(255, 255, 255, 0.13);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      padding: 4px 9px;
-      border-radius: 8px;
     }
 
     .meta-info .genres {
@@ -421,7 +421,7 @@
       border-color: rgba(116, 172, 255, 0.46);
     }
     .tag[data-tag="Content"] {
-      background: rgba(193, 154, 107, 0.28);
+      background: rgba(0, 255, 255, 0.25);
       color: #d6f3ff;
       border-color: rgba(96, 206, 252, 0.45);
     }
@@ -436,7 +436,7 @@
       border-color: rgba(156, 218, 124, 0.44);
     }
     .tag[data-tag="Live-Ops"] {
-      background: rgba(52, 202, 178, 0.28);
+      background: rgba(34, 139, 34, 0.2);
       color: #d4faf2;
       border-color: rgba(86, 218, 196, 0.45);
     }
@@ -451,13 +451,13 @@
       border-color: rgba(250, 148, 164, 0.46);
     }
     .tag[data-tag="Systems"] {
-      background: rgba(126, 144, 252, 0.32);
+      background: rgba(102, 51, 153, 0.2);
       color: #e2e6ff;
       border-color: rgba(154, 168, 255, 0.48);
     }
     .tag[data-tag="Technical"] {
-      background: rgba(119, 136, 153, 0.28);
-      color: #d6faf5;
+      background: rgba(255, 204, 153, 0.22);
+      color: #dce9ff;
       border-color: rgba(106, 222, 208, 0.45);
     }
 
@@ -486,7 +486,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.35rem;
+      font-size: 1.6rem;
       color: var(--text-primary);
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid var(--glass-border-strong);
@@ -1111,7 +1111,7 @@
       <div class="card-link" style="cursor:default;">
         <div class="card">
           <div class="card-header">
-            <div style="width:60px;height:60px;border-radius:15px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);display:flex;align-items:center;justify-content:center;font-size:1.5em;">🔒</div>
+            <div style="width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.12);border:1px solid rgba(15,23,42,0.38);box-shadow:0 6px 14px rgba(22,28,40,0.24),inset 0 1px 0 rgba(255,255,255,0.16);display:flex;align-items:center;justify-content:center;font-size:1.5em;">🔒</div>
             <h3 style="color:#d4dce8;">Coming Soon</h3>
           </div>
           <div class="meta-info"><p class="genres">~</p></div>
